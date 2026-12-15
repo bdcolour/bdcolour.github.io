@@ -6,12 +6,12 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#14171c">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
 <style>
-:root{--bg:#f4f7f5;--card:#fff;--text:#14221a;--muted:#4b5d52;--line:#d5e0d9;--green:#15803d;--greenh:#166534}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1a14;--card:#17261d;--text:#e8f2ec;--muted:#a3b8ab;--line:#2c4136;--green:#16a34a;--greenh:#15803d}}
+:root{color-scheme:light;--bg:#f4f7f5;--card:#fff;--text:#14221a;--muted:#4b5d52;--line:#d5e0d9;--green:#15803d;--greenh:#166534}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:'Hind Siliguri',sans-serif;line-height:1.5}
 .bar{background:var(--card);border-bottom:1px solid var(--line)}
@@ -81,7 +81,7 @@ const link=(k,v)=>{v=(v||'').trim();if(!v)return null;
   if(k==='whatsapp'){const d=v.replace(/\D/g,'');return d?'https://wa.me/'+d:null;}
   if(k==='telegram'){if(https(v))return v;const u=v.replace(/^@/,'').replace(/[^\w]/g,'');return u?'https://t.me/'+u:null;}
   if(k==='facebook')return https(v)?v:null;return null;};
-[['whatsapp','WhatsApp','#0f7a6d','W'],['telegram','Telegram','#1b76a8','T'],['imo','IMO','#1a6fd1','imo'],['facebook','Facebook','#1565c0','f']].forEach(([k,n,c,g])=>{
+[['facebook','Facebook','#1565c0','f']].forEach(([k,n,c,g])=>{
   const v=(s[k]||'').trim(),href=link(k,v);
   const t=href?el('a','tile'):el('button','tile');
   if(href){t.href=href;t.target='_blank';t.rel='noopener';}

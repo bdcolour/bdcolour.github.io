@@ -5,12 +5,9 @@
   "sizeMB": 25.3,
   "downloadUrl": "app.apk",
   "icon": "icon.png",
-  "screenshots": ["ss1.png", "ss2.png"],
-  "support": {
-    "whatsapp": "",
-    "telegram": "",
-    "imo": "",
-    "facebook": "https://www.facebook.com/share/1EjdkgfdMc"
-  },
+  "screenshots": [
+    "ss1.png",
+    "ss2.png"
+  ],
   "downloadsText": "১৭ লাখ+"
 }

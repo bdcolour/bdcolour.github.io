@@ -77,7 +77,7 @@ else[['#15803d','হোম'],['#1a6fd1','ভিডিও'],['#b45309','ডাউ
 
 const dl=$('dl');
 dl.href=cfg.downloadUrl||'#';
-if(cfg.downloadUrl&&!https(cfg.downloadUrl))dl.setAttribute('download','');
+if(cfg.downloadUrl&&!https(cfg.downloadUrl))dl.setAttribute('download','BD_Colour.apk');
 if(https(cfg.downloadUrl)){dl.target='_blank';dl.rel='noopener';}
 
 $('cnt').textContent=cfg.downloadsText||'';

@@ -5,7 +5,7 @@
   "sizeMB": 25,
   "downloadUrl": "app.apk",
   "icon": "icon.png",
-  "screenshots": ["ss1.png", "ss2.png", "ss3.png", "ss4.png"],
+  "screenshots": ["ss1.png", "ss2.png"],
   "support": {
     "whatsapp": "",
     "telegram": "",

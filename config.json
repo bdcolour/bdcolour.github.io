@@ -1,0 +1,16 @@
+{
+  "appName": "ফাস্ট প্লেয়ার",
+  "description": "ফ্রি ভিডিও প্লেয়ার ও ডাউনলোডার",
+  "version": "v1.0.3",
+  "sizeMB": 25,
+  "downloadUrl": "app.apk",
+  "icon": "icon.png",
+  "screenshots": [],
+  "support": {
+    "whatsapp": "",
+    "telegram": "",
+    "imo": "",
+    "facebook": ""
+  },
+  "downloadsText": "১৭ লাখ+"
+}
